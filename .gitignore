@@ -2,9 +2,8 @@
 uploads/*
 !uploads/.gitkeep
 
-# Ignore vendor (TCPDF is large)
-# Uncomment if you want to exclude TCPDF from repo
-# vendor/
+# Ignore vendor (TCPDF is large - download separately)
+vendor/
 
 # Ignore system files
 .DS_Store
