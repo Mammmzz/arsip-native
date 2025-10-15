@@ -1,0 +1,36 @@
+# Ignore uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Ignore vendor (TCPDF is large)
+# Uncomment if you want to exclude TCPDF from repo
+# vendor/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore logs
+*.log
+error_log
+
+# Ignore config files with sensitive data (if any)
+# config/database.php
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp
+
+# Ignore backup files
+*.bak
+*.backup
+

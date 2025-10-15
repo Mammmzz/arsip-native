@@ -1,0 +1,22 @@
+RewriteEngine On
+
+# Prevent access to sensitive files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Error pages (optional)
+ErrorDocument 404 /arsip-native/index.php
+ErrorDocument 403 /arsip-native/index.php
+
+# PHP settings
+php_flag display_errors On
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
+php_value max_input_time 300
+
